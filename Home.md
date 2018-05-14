@@ -1,5 +1,5 @@
 ## **The analog shield**
-** Todo list **
+**Todo list**
 
  - [ ] Update with new schematic and new references
  - [ ] Build solder instructions
