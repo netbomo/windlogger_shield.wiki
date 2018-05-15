@@ -58,9 +58,9 @@ The sensors used can be for alternating currents or for continuous currents:
 Continuous current: Lem Hass 50-s, -50 / + 50A possible. Lem HTFS 200, -200 / + 200A possible.
 Alternating current: SCT-013-000, 0-100A possible, choose the burden resistor for the precision.
    
- - **DC operation**: To use the Hass 50-s or HTFS 200 LEM probes, no burden resistor is needed, the sensor provides directly an image voltage centered on + 5V / 2 provided by Ix_lo.
+ - **DC operation** To use the Hass 50-s or HTFS 200 LEM probes, no burden resistor is needed, the sensor provides directly an image voltage centered on + 5V / 2 provided by Ix_lo.
 
- - **AC operation**: The resistor called "burden resistor" makes it possible to obtain an image of the current coming from the sensor. The value of this resistance varies according to the amperage
+ - **AC operation** The resistor called "burden resistor" makes it possible to obtain an image of the current coming from the sensor. The value of this resistance varies according to the amperage
 
 ![enter image description here](https://lh3.googleusercontent.com/qdVnZa9O86IpQaJZatqGRUlXVN_saqkr7gD1mEVA4aCvNlrhfbL7BXFkKOxydJ6yaeR2qGsXZvU)
 
